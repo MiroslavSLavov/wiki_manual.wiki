@@ -6,6 +6,8 @@
 | text1 | text2 | text3 |
 | text11 | text21 | text31 |
 
+![This is funny cat!](https://github.com/MiroslavSLavov/wiki_manual/blob/main/unnamed.jpg)
+
 
 
 

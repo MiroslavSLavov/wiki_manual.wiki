@@ -8,7 +8,7 @@
 
 ![This is funny cat!](https://github.com/MiroslavSLavov/wiki_manual/blob/main/unnamed.jpg)
 
-
+[Example code](https://github.com/MiroslavSLavov/wiki_manual/blob/main/topic_syntax_markdown.txt)
 
 
 ### Header 3
